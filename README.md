@@ -35,8 +35,7 @@ This profile is my notebook. Every repo, commit, and README here is a step in th
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mo-FouadX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090b&include_all_commits=true" alt="Mohamed's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mo-FouadX&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090b&langs_count=6" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mo-FouadX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090b" alt="Mohamed's GitHub stats" />
 </p>
 
 ---
