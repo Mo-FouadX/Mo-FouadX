@@ -41,5 +41,13 @@ This profile is my notebook. Every repo, commit, and README here is a step in th
 ---
 
 <p align="center">
+  <a href="https://github.com/Mo-FouadX">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.png" />
+      <img src="./assets/logo-dark.png" alt="Mohamed Fouad logo" width="44" />
+    </picture>
+  </a>
+  <br /><br />
   <a href="https://github.com/Mo-FouadX"><img src="https://img.shields.io/badge/GitHub-Mo--FouadX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Mo-FouadX" /></a>
 </p>
